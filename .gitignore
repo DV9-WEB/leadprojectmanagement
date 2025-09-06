@@ -1,0 +1,49 @@
+# Node & Vendor
+/node_modules
+/vendor
+
+# Laravel storage & cache
+/public/hot
+/public/storage
+/public/user-uploads/*
+!public/user-uploads/.htaccess
+/storage/*.key
+/storage/app/*
+/storage/framework/*
+/storage/logs/*
+!storage/app/public/
+storage/reviewed
+storage/fonts/installed-fonts.json
+/storage/installed
+/storage/framework/laravel-excel/
+/bootstrap/cache/*
+
+# Env files
+.env
+.env.*
+!.env.example
+.env.backup
+
+# PHPUnit
+.phpunit.result.cache
+
+# Homestead / Vagrant
+Homestead.json
+Homestead.yaml
+/.vagrant
+
+# IDE / Editor
+/.idea
+/.vscode
+
+# Logs / Debug
+npm-debug.log
+yarn-error.log
+*.zip
+.DS_Store
+mix.js.map
+mix-manifest.json
+ngrok
+
+# Grumphp
+grumphp.yml
